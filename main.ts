@@ -31,7 +31,7 @@ const MIN_NOTIONAL = 1_000_000n;
 const MAX_OPEN_POSITIONS = 10;
 const HARD_MAX_ORDERS = 16;
 const MAX_SLIPPAGE_BPS = 500;
-const REBALANCE_BAND = 300 / Number(BPS); // 3%
+const REBALANCE_BAND = 350 / Number(BPS); // 3.5%
 const MAX_TARGET_WEIGHT = 0.20;
 
 interface SymbolMetrics {
@@ -511,3 +511,4 @@ await runBars({
 // Revision beta for makefun-sol-usdc-paper.
 // Revision gamma for makefun-sol-usdc-paper.
 // Revision delta for makefun-sol-usdc-paper.
+// Band tuned for makefun-sol-usdc-paper.
