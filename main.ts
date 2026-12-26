@@ -11,6 +11,7 @@ import {
   type OrderInput,
   type SellInput,
 } from "./vendor/makefun-bars.ts";
+import { clamp } from "./risk.ts";
 
 const UNIVERSE = [
   "FARTCOIN",
@@ -512,3 +513,6 @@ await runBars({
 // Revision gamma for makefun-sol-usdc-paper.
 // Revision delta for makefun-sol-usdc-paper.
 // Band tuned for makefun-sol-usdc-paper.
+
+// Risk helpers are available for exposure clamping.
+void clamp;
